@@ -1,6 +1,6 @@
 [versions]
 jvm = "21"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # Kotlin API level: the lowest the compiler accepts. 2024.2, the lowest supported platform, bundles Kotlin 1.9, so the
 # Plugin Verifier checks that the plugin calls nothing 1.9 lacks.
 kotlinApi = "2.0"
